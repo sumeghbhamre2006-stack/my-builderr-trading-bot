@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T17:58:15Z",
+  "generated_at_utc": "2026-12-18T21:29:59Z",
   "as_of_market_date": "2026-12-18",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -8,73 +8,73 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 99634.61,
-      "pnl": -365.39,
-      "ret": -0.0037,
+      "equity": 99728.66,
+      "pnl": -271.34,
+      "ret": -0.0027,
       "trades": 14
     },
     {
       "name": "sector-rotation",
       "label": "reference",
-      "equity": 95223.14,
-      "pnl": -4776.86,
-      "ret": -0.0478,
+      "equity": 95160.72,
+      "pnl": -4839.28,
+      "ret": -0.0484,
       "trades": 11
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 93101.41,
-      "pnl": -6898.59,
-      "ret": -0.069,
+      "equity": 92991.38,
+      "pnl": -7008.62,
+      "ret": -0.0701,
       "trades": 133
     },
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 91195.59,
-      "pnl": -8804.41,
-      "ret": -0.088,
+      "equity": 91455.35,
+      "pnl": -8544.65,
+      "ret": -0.0854,
       "trades": 57
     },
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "equity": 91013.57,
-      "pnl": -8986.43,
-      "ret": -0.0899,
+      "equity": 90999.82,
+      "pnl": -9000.18,
+      "ret": -0.09,
       "trades": 14
     },
     {
       "name": "ai-momentum-basket",
       "label": "house \u00b7 aggressive",
-      "equity": 90143.93,
-      "pnl": -9856.07,
-      "ret": -0.0986,
+      "equity": 90535.19,
+      "pnl": -9464.81,
+      "ret": -0.0946,
       "trades": 13
     },
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87332.41,
-      "pnl": -12667.59,
-      "ret": -0.1267,
+      "equity": 87310.43,
+      "pnl": -12689.57,
+      "ret": -0.1269,
       "trades": 182
     },
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 82946.15,
-      "pnl": -17053.85,
-      "ret": -0.1705,
+      "equity": 82904.15,
+      "pnl": -17095.85,
+      "ret": -0.171,
       "trades": 207
     },
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71904.76,
-      "pnl": -28095.24,
-      "ret": -0.281,
+      "equity": 71963.07,
+      "pnl": -28036.93,
+      "ret": -0.2804,
       "trades": 160
     }
   ]
