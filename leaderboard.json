@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T21:29:59Z",
+  "generated_at_utc": "2026-12-19T00:59:37Z",
   "as_of_market_date": "2026-12-18",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -32,17 +32,17 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 91455.35,
-      "pnl": -8544.65,
-      "ret": -0.0854,
+      "equity": 91448.53,
+      "pnl": -8551.47,
+      "ret": -0.0855,
       "trades": 57
     },
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "equity": 90999.82,
-      "pnl": -9000.18,
-      "ret": -0.09,
+      "equity": 90993.76,
+      "pnl": -9006.24,
+      "ret": -0.0901,
       "trades": 14
     },
     {
@@ -72,8 +72,8 @@
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71963.07,
-      "pnl": -28036.93,
+      "equity": 71959.99,
+      "pnl": -28040.01,
       "ret": -0.2804,
       "trades": 160
     }
