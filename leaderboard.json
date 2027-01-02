@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T20:39:18Z",
+  "generated_at_utc": "2027-01-02T01:47:37Z",
   "as_of_market_date": "2026-12-31",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -24,8 +24,8 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 92972.49,
-      "pnl": -7027.51,
+      "equity": 92972.48,
+      "pnl": -7027.52,
       "ret": -0.0703,
       "trades": 57
     },
@@ -72,8 +72,8 @@
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72198.44,
-      "pnl": -27801.56,
+      "equity": 72198.45,
+      "pnl": -27801.55,
       "ret": -0.278,
       "trades": 160
     }
